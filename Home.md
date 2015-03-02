@@ -8,7 +8,7 @@ This wiki serves to help get developers started working with or contributing to 
 
 ## Quick Links
 
-[About SELinux Fedora project](About) | [Roadmap/Development](Roadmap) | [Contributing](Contributing) | [Demos](Demos) | [Documentation] (Doc)
+[About SELinux Fedora policy project](About) | [Roadmap/Development](Roadmap) | [Contributing](Contributing) | [Demos](Demos) | [Documentation] (Doc)
 :---: | :---: | :---: | :---: | :---:
  | | | | ![Documentation](http://cockpit-project.org/images/item-documentation.png) 
 An introduction to the project, project goals, contact info. | Roadmap of planned features and the current development. | What you need to know to contribute to SELinux Fedora policy: Design and coding guidelines, how to start hacking, ship own policy... | Talks, videos, blogs about SELinux Fedora policy. | User documentation.
