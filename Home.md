@@ -1,4 +1,4 @@
-### Fedora SELinux policy
+## Fedora SELinux policy
 
 SELinux Fedora policy is a large patch off the mainline. 
 See https://github.com/TresysTechnology/refpolicy/wiki to read more about SELinux Reference Policy project (refpolicy).
