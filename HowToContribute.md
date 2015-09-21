@@ -29,6 +29,7 @@ When submitting patches against Fedora Policy Github, try to follow these advice
  * commented
  * compilable 
 
+For more details, where/how you could create/test your fixes, see [Packaging section](https://github.com/fedora-selinux/selinux-policy/wiki/Packaging) on thiw wiki.
 
 
 
