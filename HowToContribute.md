@@ -4,8 +4,8 @@ If you are interested in Fedora SELinux policy development, feel free to contact
 
 For more detail questions, ideas and bugs, you can use 
 
-* Fedora SELinux mailing list
-* Red Hat Bugzilla
+* [Fedora SELinux mailing list](https://lists.fedoraproject.org/pipermail/selinux/)
+* [Red Hat Bugzilla](https://bugzilla.redhat.com)
 * _#fedora-selinux_ on _irc.freenode.net_
 
 or upstream channels
