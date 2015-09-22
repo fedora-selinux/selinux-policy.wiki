@@ -1,6 +1,6 @@
 ## Purpose
 
-SELinux Fedora Policy is a large patch off the mainline. The [fedora-selinux/selinux-policy](https://github.com/selinux-policy/selinux-policy.git) makes Fedora Policy packaging more simpler and transparent for developers, upstream developers and users. It is used for applying downstream Fedora fixes, for a communication about proposed/committed changes, for a communication with upstream and with community. It reflects upstream repository structure to make a way for submitting patches to upstream much more easier.  
+SELinux Fedora Policy is a large patch off the mainline. The [fedora-selinux/selinux-policy](https://github.com/selinux-policy/selinux-policy.git) makes Fedora Policy packaging more simple and transparent for developers, upstream developers and users. It is used for applying downstream Fedora fixes, for communication about proposed/committed changes, for communication with upstream and the community. It reflects upstream repository structure to make submitting patches to upstream easy.
 
 ## Structure
 
@@ -20,11 +20,11 @@ On GitHub, we have two branches for each dist-git repository.
       origin/rawhide-base
       origin/rawhide-contrib
 
-Note: _master_ branch on GitHub does not reflect master branch in dist-git. For this purpose, they are created _rawhide-base_/_rawhide-contrib_ github branches.
+Note: _master_ branch on GitHub does not reflect master branch in dist-git. For this purpose, we created the _rawhide-base_/_rawhide-contrib_ github branches.
 
 ### dist-git
 
-Package sources in dist-git are composed from release tarballs, _policy-$FEDORA_RELEASE-{contrib,base}.patch_ files files together with another configuration files.
+Package sources in dist-git are composed from release tarballs, _policy-$FEDORA_RELEASE-{contrib,base}.patch_ files files together with other configuration files.
 
     $ git ls-tree --name-only HEAD
     ..
@@ -39,7 +39,7 @@ The most important are _policy-$FEDORA_RELEASE-{contrib,base}.patch_ files which
     # git diff eb4512f6eb13792c76ff8d3e6f2df3a7155db577 f23-base > policy-f23-base.patch
     # git diff 64302b790bf2b39d93610e1452c8361d56966ae0 f23-contrib > policy-f23-contrib.patch
 
-The given commit numbers matching Upstream Reference Policy commits against which we did an upstream merge and created release tarballs.
+The given commit numbers match Upstream Reference Policy commits against which we did an upstream merge and created release tarballs.
 
 ## Build process
 
@@ -51,7 +51,7 @@ The given commit numbers matching Upstream Reference Policy commits against whic
 
 1. create, backport, cherry-pick needed changes to a particular branch and push them
 
-1. generate patches for chosen branche(s)
+1. generate patches for chosen branch(es)
 
 		$ git diff eb4512f6eb13792c76ff8d3e6f2df3a7155db577 f23-base > policy-f23-base.patch
 		$ git diff 64302b790bf2b39d93610e1452c8361d56966ae0 f23-contrib > policy-f23-contrib.patch
