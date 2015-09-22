@@ -17,10 +17,10 @@ or upstream channels
 Fedora SELinux policy changes should be submitted by pull requests on GitHub.
 
 ##Patches
-When submitting patches against Fedora Policy Github, try to follow these advices:
+When submitting patches against Fedora Policy Github, try to follow this advice:
 * Make sure you create a new pull request against up-to-date repositories.
 * Do not increase the version numbers in the policy_module() lines.
-* Make logical and small changes per a commit.
+* Make logical and small changes per commit.
  * More commits can be a part of one pull request.
 * If possible, try to avoid disjoint changes to different modules in a single commit.
 * Proposed changes should not break anything.
@@ -29,7 +29,4 @@ When submitting patches against Fedora Policy Github, try to follow these advice
  * commented
  * compilable 
 
-For more details, where/how you could create/test your fixes, see [Packaging section](https://github.com/fedora-selinux/selinux-policy/wiki/Packaging) on thiw wiki.
-
-
-
+For more details, where/how you could create/test your fixes, see [Packaging section](https://github.com/fedora-selinux/selinux-policy/wiki/Packaging) on this wiki.
