@@ -29,4 +29,51 @@ When submitting patches against Fedora Policy Github, try to follow this advice:
  * commented
  * compilable 
 
-For more details, where/how you could create/test your fixes, see [Packaging section](https://github.com/fedora-selinux/selinux-policy/wiki/Packaging) on this wiki.
+For additional details, where/how we do distro packaging see [Packaging section](https://github.com/fedora-selinux/selinux-policy/wiki/Packaging) on this wiki.
+
+##Patches - real example
+
+The following example show you how to submit a pull request for lircd policy against f23-contrib branch.
+
+1. Go to https://github.com/fedora-selinux/selinux-policy.
+1. Fork the project using Fork button.
+1. Use a git address of your cloned repository, eg. _git@github.com:mgrepl/selinux-policy.git_ to clone the  repository to your local system.
+
+        $ git clone  git@github.com:mgrepl/selinux-policy.git 
+
+        $ cd selinux-policy
+
+1. Set the original project repository as a remote with SELinuxFedoraPolicy name and fetch it.
+
+        $ git remote add SELinuxFedoraPolicy git@github.com:fedora-selinux/selinux-policy.git
+
+        $ git fetch SELinuxFedoraPolicy
+
+1. Create a feature branch based on SELinuxFedoraPolicy/f23-contrib branch.
+
+        $ git checkout -t SELinuxFedoraPolicy/f23-contrib -b f23-contrib-lircd
+
+1. Edit lircd.te file.
+
+                $ git diff
+                diff --git a/lircd.te b/lircd.te
+                index 62ca3e4..eeaa01c 100644
+                --- a/lircd.te
+                +++ b/lircd.te
+                @@ -68,6 +68,8 @@ term_use_ptmx(lircd_t)
+                 term_use_usb_ttys(lircd_t)
+                 term_use_unallocated_ttys(lircd_t)
+ 
+                +auth_read_passwd(lircd_t)
+
+1. Commit and push changes.
+
+                $ git add -p
+
+                $ git commit
+
+                $ git push origin HEAD
+
+1. Go to your cloned project page on GitHub, choose your feature branch (f23-contrib-lircd) and click on "Compare & pull request" button. Choose f23-contrib for fedora-selinux/selinux-policy, check your changes, add your comment and click on "Create pull request" button. 
+
+
