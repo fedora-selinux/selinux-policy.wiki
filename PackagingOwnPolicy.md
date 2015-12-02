@@ -14,8 +14,8 @@ SELinux Fedora policy provides a process isolation for a huge number of componen
 
  The key issue comes from a policy language for cases where we need to access private project types from the distro policy. To don't break basic policy concepts (modularity) we need to have a way how to pass private project types in the distro policy rather than require them in project policies.
 
- ... link to a blog
-
+ http://lvrabec-selinux.rhcloud.com/2015/12/01/troubles-with-custom-selinux-modules/
+ 
 ## Benefits ##
  * better integrity of the default policy
  * performance 
