@@ -5,20 +5,30 @@ SELinux Fedora Policy is a large patch off the mainline. The [fedora-selinux/sel
 ## Structure
 
 ### github
-On GitHub, we have two branches for each dist-git repository.
+On GitHub, we have two repositories (selinux-policy and selinux-policy-contrib ) for dist-git repository.
 
+    $ cd selinux-policy
     $ git remote -v
-    origin	git@github.com:selinux-policy/selinux-policy.git (fetch)
+    origin	git@github.com:fedora-selinux/selinux-policy.git (fetch)
+
 
     $ git branch -r
-      origin/HEAD -> origin/master
-      origin/f22-base
-      origin/f22-contrib
-      origin/f23-base
-      origin/f23-contrib
-      origin/master
-      origin/rawhide-base
-      origin/rawhide-contrib
+    origin/HEAD -> origin/master
+    origin/f27
+    origin/f28
+    origin/master
+    origin/rawhide
+
+    $ cd selinux-policy-contrib
+    $ git remote -v 
+    origin	git@github.com:fedora-selinux/selinux-policy-contrib.git (fetch)
+
+    $ git branch -r
+    origin/HEAD -> origin/master
+    origin/f27
+    origin/f28
+    origin/master
+    origin/rawhide
 
 Note: _master_ branch on GitHub does not reflect master branch in dist-git. For this purpose, we created the _rawhide-base_/_rawhide-contrib_ github branches.
 
