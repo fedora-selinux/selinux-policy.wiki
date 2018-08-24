@@ -1,4 +1,4 @@
-##Contributing
+## Contributing
 If you are interested in Fedora SELinux policy development, feel free to contact us on the 
 * [Fedora SELinux Policy GitHub](https://github.com/fedora-selinux/selinux-policy.git)
 
@@ -16,7 +16,7 @@ or upstream channels
 
 Fedora SELinux policy changes should be submitted by pull requests on GitHub.
 
-##Patches
+## Patches
 When submitting patches against Fedora Policy Github, try to follow this advice:
 * Make sure you create a new pull request against up-to-date repositories.
 * Do not increase the version numbers in the policy_module() lines.
@@ -31,7 +31,7 @@ When submitting patches against Fedora Policy Github, try to follow this advice:
 
 For additional details, where/how we do distro packaging see [Packaging section](https://github.com/fedora-selinux/selinux-policy/wiki/Packaging) on this wiki.
 
-##Patches - real example
+## Patches - real example
 
 The following example show you how to submit a pull request for lircd policy against f23-contrib branch.
 
