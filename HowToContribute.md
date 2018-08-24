@@ -1,6 +1,7 @@
 ## Contributing
 If you are interested in Fedora SELinux policy development, feel free to contact us on the 
 * [Fedora SELinux Policy GitHub](https://github.com/fedora-selinux/selinux-policy.git)
+* [Fedora SELinux Policy Contrib GitHub](https://github.com/fedora-selinux/selinux-policy-contrib.git)
 
 For more detail questions, ideas and bugs, you can use 
 
@@ -33,25 +34,25 @@ For additional details, where/how we do distro packaging see [Packaging section]
 
 ## Patches - real example
 
-The following example show you how to submit a pull request for lircd policy against f23-contrib branch.
+The following example show you how to submit a pull request for lircd policy against rawhide branch.
 
-1. Go to https://github.com/fedora-selinux/selinux-policy.
+1. Go to https://github.com/fedora-selinux/selinux-policy-contrib.
 1. Fork the project using Fork button.
-1. Use a git address of your cloned repository, eg. _git@github.com:mgrepl/selinux-policy.git_ to clone the  repository to your local system.
+1. Use a git address of your cloned repository, eg. _git@github.com:mgrepl/selinux-policy-contrib.git_ to clone the  repository to your local system.
 
-        $ git clone  git@github.com:mgrepl/selinux-policy.git 
+        $ git clone  git@github.com:mgrepl/selinux-policy-contrib.git 
 
-        $ cd selinux-policy
+        $ cd selinux-policy-contrib
 
 1. Set the original project repository as a remote with SELinuxFedoraPolicy name and fetch it.
 
-        $ git remote add SELinuxFedoraPolicy git@github.com:fedora-selinux/selinux-policy.git
+        $ git remote add SELinuxFedoraPolicy git@github.com:fedora-selinux/selinux-policy-contrib.git
 
         $ git fetch SELinuxFedoraPolicy
 
-1. Create a feature branch based on SELinuxFedoraPolicy/f23-contrib branch.
+1. Create a feature branch based on SELinuxFedoraPolicy/rawhide branch.
 
-        $ git checkout -t SELinuxFedoraPolicy/f23-contrib -b f23-contrib-lircd
+        $ git checkout -t SELinuxFedoraPolicy/rawhide -b rawhide-lircd
 
 1. Edit lircd.te file.
 
@@ -74,6 +75,6 @@ The following example show you how to submit a pull request for lircd policy aga
 
                 $ git push origin HEAD
 
-1. Go to your cloned project page on GitHub, choose your feature branch (f23-contrib-lircd) and click on "Compare & pull request" button. Choose f23-contrib for fedora-selinux/selinux-policy, check your changes, add your comment and click on "Create pull request" button. 
+1. Go to your cloned project page on GitHub, choose your feature branch (rawhide-lircd) and click on "Compare & pull request" button. Choose rawhide for fedora-selinux/selinux-policy-contrib, check your changes, add your comment and click on "Create pull request" button. 
 
 
