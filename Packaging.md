@@ -30,26 +30,10 @@ On GitHub, we have two repositories (selinux-policy and selinux-policy-contrib )
     origin/master
     origin/rawhide
 
-Note: _master_ branch on GitHub does not reflect master branch in dist-git. For this purpose, we created the _rawhide-base_/_rawhide-contrib_ github branches.
+Note: _master_ branch on GitHub does not reflect master branch in dist-git. For this purpose, we created the _rawhide github branches in both selinux-policy and selinux-policy-contrib repositories.
 
 ### dist-git
-
-Package sources in dist-git are composed from release tarballs, _policy-$FEDORA_RELEASE-{contrib,base}.patch_ files files together with other configuration files.
-
-    $ git ls-tree --name-only HEAD
-    ..
-    policy-f23-base.patch
-    policy-f23-contrib.patch
-    selinux-policy.spec
-    ..
-
-The most important are _policy-$FEDORA_RELEASE-{contrib,base}.patch_ files which are generated from dist-git branches for given release by the specific way. You can see a comment in _selinux-policy.spec_ file
-
-    # Use the following commands to create patches from https://github.com/fedora-selinux/selinux-policy
-    # git diff eb4512f6eb13792c76ff8d3e6f2df3a7155db577 f23-base > policy-f23-base.patch
-    # git diff 64302b790bf2b39d93610e1452c8361d56966ae0 f23-contrib > policy-f23-contrib.patch
-
-The given commit numbers match Upstream Reference Policy commits against which we did an upstream merge and created release tarballs.
+Package sources in dist-git are generally composed from a _selinux-policy and _selinux-policy-contrib repository snapshots tarballs and from other config files.
 
 ## Build process
 
@@ -59,12 +43,13 @@ The given commit numbers match Upstream Reference Policy commits against which w
 		$ git clone git@github.com:fedora-selinux/selinux-policy.git
 		$ cd selinux-policy
 
+1. clone [fedora-selinux/selinux-policy-contrib](https://github.com/fedora-selinux/selinux-policy-contrib) repository
+	
+		$ cd ~/devel/github
+		$ git clone git@github.com:fedora-selinux/selinux-policy-contrib.git
+		$ cd selinux-policy-contrib
+
 1. create, backport, cherry-pick needed changes to a particular branch and push them
-
-1. generate patches for chosen branch(es)
-
-		$ git diff eb4512f6eb13792c76ff8d3e6f2df3a7155db577 f23-base > policy-f23-base.patch
-		$ git diff 64302b790bf2b39d93610e1452c8361d56966ae0 f23-contrib > policy-f23-contrib.patch
 
 1. clone **selinux-policy** dist-git repository
 
@@ -72,11 +57,11 @@ The given commit numbers match Upstream Reference Policy commits against which w
 		$ fedpkg clone selinux-policy 
 		$ cd selinux-policy
 
-1. recreate *policy-$FEDORA_RELEASE-{contrib,base}.patch* files
+1. Download the latest snaphots from selinux-policy and selinux-policy-contrib github repositories
 
-		$ cp ~/devel/github/selinux-policy/policy-$FEDORA_RELEASE-{contrib,base}.patch ~/devel/dist-git/selinux-policy
+              $ ./make-rhat-patches.sh
 
 1. add changes to the dist-git repository, bump release, create a changelog entry, commit and push
 1. build the package
 	
-		$ fedpkg build
+         $ fedpkg build
