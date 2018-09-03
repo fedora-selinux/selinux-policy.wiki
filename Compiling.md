@@ -8,6 +8,7 @@
 * Python PyXML
 * GCC
 * git
+* m4
 
 ## Download sources
 
