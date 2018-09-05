@@ -7,6 +7,7 @@
 * policycoreutils 2.8.6
 * Python PyXML
 * GCC
+* make
 * git
 * m4
 
