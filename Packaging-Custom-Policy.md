@@ -1,1 +1,1 @@
-This topic is covered in depth by [SELinux Fedora Wiki pages](https://fedoraproject.org/wiki/SELinux/IndependentPolicy).
+This topic is covered in depth by [SELinux Wiki pages](https://fedoraproject.org/wiki/SELinux/IndependentPolicy).
